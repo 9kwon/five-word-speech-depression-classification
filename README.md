@@ -1,4 +1,4 @@
-# Acoustic and Lexical Features of Five Daily Spoken Words for Smartphone-Based Classifiction of Depressive Symptoms in Police Officers
+# Acoustic and Lexical Features of Five Daily Spoken Words for Smartphone-Based Classification of Depressive Symptoms in Police Officers
 
 Public release of the analysis code for the manuscript above.
 
@@ -50,7 +50,7 @@ The combined model uses 35 participant-level features: 26 acoustic (the across-d
 
 `lex_pos_affect`, `lex_neg_dep`, `lex_neg_stress`, `lex_wellness`, `lex_daily_burden`, `lex_self_focus`, `domain_entropy`, `global_sub_entropy`, `lag1_word_jaccard_mean`
 
-`acoustic_feature_extraction.py` extracts a broader set of candidate descriptors; the 13 retained variables are listed in Table 2 of the manuscript. The start cue (`start_recording`) is exported separately for quality control and was not used in the models.
+`acoustic_feature_extraction.py` extracts a broader set of candidate descriptors; the 13 retained variables are listed in Table II of the manuscript. The start cue (`start_recording`) is exported separately for quality control and was not used in the models.
 
 ## Installation
 
