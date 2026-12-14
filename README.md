@@ -1,4 +1,4 @@
-# Smartphone-based detection of depressive symptoms from five daily spoken words in active-duty police officers: development and internal validation study
+# Acoustic and Lexical Features of Five Daily Spoken Words for Smartphone-Based Classifiction of Depressive Symptoms in Police Officers
 
 Public release of the analysis code for the manuscript above.
 
