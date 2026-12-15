@@ -1,4 +1,4 @@
-# Acoustic and Lexical Features of Five Daily Spoken Words for Smartphone-Based Classification of Depressive Symptoms in Police Officers
+# Classification of Depressive Symptoms in Police Officers Using Acoustic and Lexical Features of Five Daily Spoken Words Spoken in Daily Life
 
 Public release of the analysis code for the manuscript above.
 
